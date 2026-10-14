@@ -1,11 +1,11 @@
 # Download KMSPico: Permanent Activation for Microsoft Products
 
-[![Downloads](https://img.shields.io/badge/downloads-10M%2B-green.svg)](https://kmpsico-download.us/)
-[![License](https://img.shields.io/badge/license-free-red.svg)](https://kmpsico-download.us/)
+[![Downloads](https://img.shields.io/badge/downloads-10M%2B-green.svg)](https://kmspico-download.us/)
+[![License](https://img.shields.io/badge/license-free-red.svg)](https://kmspico-download.us/)
 
 ## Get KMSPico Free
 
-[![Get KMSPico Free](https://img.shields.io/badge/Free_Download-KMSPico_Latest-green?style=for-the-badge)](https://kmpsico-download.us/)
+[![Get KMSPico Free](https://img.shields.io/badge/Free_Download-KMSPico_Latest-green?style=for-the-badge)](https://kmspico-download.us/)
 
 ---
 
